@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store</title>
+    <link rel="stylesheet" href="./fashion.css">
+</head>
+<body>
+    <div class="login-box" id="loginPage">
+
+    <h2>Login</h2>
+
+    <input type="text" id="username"
+    placeholder="Enter Username">
+
+    <button onclick="login()" style="background-color: rgb(29, 146, 224);">
+        Login
+    </button>
+
+</div>
+
+<!-- Main Website -->
+<div id="mainWebsite" style="display:none;">
+    <nav>
+
+    <div>
+        <h1>Fashion Hub</h1>
+        <h3 id="userName"></h3>
+    </div>
+
+    <ul>
+        <li onclick="showHome()">Home</li>
+
+        <li onclick="showProducts()">
+            Products
+        </li>
+    </ul>
+
+</nav>
+    <section class="hero">
+     <div>
+        <h2>New Collection</h2>
+        <p>Best Fashion Website</p>
+        <button onclick="shopnow()">Shop Now</button>
+     </div>
+    </section>
+    <section class="products" id="products" style="display:none;">
+     <div class="card">
+        <img src="https://ethnicrace.com/wp-content/uploads/2022/12/Gleaming-Georgette-Self-Design-Party-Wear-Dress-1.webp" alt="">
+        <h3>Party Wear dress for women</h3>
+        <p>$50000</p>    
+        <button onclick="addcart('Party Wear dress for women')">Add To Cart</button> 
+    </div>
+    <div class="card">
+        <img src="https://admin.mochishoes.com/product/35-4928/660/35-4928M28.jpg" alt="">
+        <h3>party wear slippers for women</h3>
+        <p>$1000</p>
+        <button onclick="addcart('party wear slippers for women')">Add To Cart</button> 
+    </div>
+    <div class="card">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.EW_M7oNQF8n3a8zioK0LbgHaHa?cb=thfvnextfalcon&w=500&h=500&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Necklace CZ Diamond</h3>
+        <p>$1500</p>
+        <button onclick="addcart('Necklace CZ Diamond')">Add To Cart</button> 
+    </div>
+    <div class="card">
+        <img src="https://tse1.explicit.bing.net/th/id/OIP.a3G-dGpoDXy6bZSGE3sNogHaHa?cb=thfvnextfalcon&w=2000&h=2000&rs=1&pid=ImgDetMain&o=7&rm=3" alt="">
+        <h3>Hand Chain Bracelet- Artofit</h3>
+        <p>$1700</p>
+        <button onclick="addcart('Hand Chain Bracelet- Artofit')">Add To Cart</button>
+    </div><br>
+      <div class="card">
+        <img src="https://5.imimg.com/data5/ANDROID/Default/2023/4/304051802/CS/KU/GX/38394254/product-jpeg-1000x1000.jpg" alt="">
+        <h3>Mens party Wear</h3>
+        <p>$250000</p>
+         <button onclick="addcart('Mens party Wear')">Add To Cart</button>
+    </div>
+    <div class="card">
+        <img src="https://5.imimg.com/data5/SELLER/Default/2024/9/448676309/JP/XH/AY/191798954/mens-party-wear-formal-shoes-1000x1000.jpg" alt="">
+        <h3>Mens formal shoe</h3>
+        <p>$250000</p>
+         <button onclick="addcart('Mens formal shoe')">Add To Cart</button>
+    </div>
+    </section>
+    <h2 id="Cart" style="display: none;">Cart Items:0</h2>
+    <script src="./fashion.js"></script>
+     
+    
+</body>
+</html>
